@@ -75,8 +75,8 @@ The source documents are **not included in this repository**. Download them from
 |---|---|---|
 | Rights of Persons with Disabilities Act, 2016 | Gazette of India (official) | Government publication |
 | Digital Personal Data Protection Act, 2023 | Gazette of India (official) | Government publication |
-| Alwakid, G.N.; Humayun, M.; Ahmad, Z. Computer-Vision- and Edge-Enabled Real-Time Assistance Framework for Visually Impaired Persons with LPWAN Emergency Signaling. *Sensors* 2025, 25, 7016. https://doi.org/10.3390/s25227016 | MDPI | Open access, CC BY 4.0 (confirm on the paper page) |
-| Rahman, F.A.; Pusparani, F.A.; Yeoh, W.L.; Fukuda, O. Smartphone-Based Seamless Scene and Object Recognition for Visually Impaired Persons. *Information* 2025, 16, 808. https://doi.org/10.3390/info16090808 | MDPI | Open access, CC BY 4.0 (confirm on the paper page) |
+| Alwakid, G.N.; Humayun, M.; Ahmad, Z. Computer-Vision- and Edge-Enabled Real-Time Assistance Framework for Visually Impaired Persons with LPWAN Emergency Signaling. *Sensors* 2025, 25, 7016. https://doi.org/10.3390/s25227016 | MDPI | Open access, CC BY 4.0  |
+| Rahman, F.A.; Pusparani, F.A.; Yeoh, W.L.; Fukuda, O. Smartphone-Based Seamless Scene and Object Recognition for Visually Impaired Persons. *Information* 2025, 16, 808. https://doi.org/10.3390/info16090808 | MDPI | Open access, CC BY 4.0  |
 | Visas: Visa Bond Program, final rule, 91 FR 48757 (3 Aug 2026) | Federal Register (federalregister.gov) | US government document |
 | Countries Subject to Visa Bonds | US Department of State, travel.state.gov (page date: DATE_HERE) | US government document |
 | Augmented reality | Wikipedia | CC BY-SA |
