@@ -1,0 +1,28 @@
+[
+  {
+    "q": "Do the two papers provide evidence that combining smartphone-based scene recognition with LPWAN emergency signaling improves safety?",
+    "tier": "reasoning",
+    "answerable": true,
+    "criteria": [
+      "Smartphone paper reports recognition performance (mAP, precision, recall)",
+      "LPWAN paper reports signaling measurements (latency, RSSI)",
+      "Treats the smartphone recognition and the LPWAN signaling as separate systems",
+      "States that neither paper measures safety outcomes",
+      "Concludes the evidence is indirect and does not prove improved safety"
+    ],
+    "max_score": 5
+  },
+  {"q": "What is the capital of France?", "tier": "general", "answerable": true, "keywords": ["Paris"]},
+  {"q": "What does GPS stand for?", "tier": "general", "answerable": true, "keywords": ["Global Positioning"]},
+  {"q": "What is augmented reality?", "tier": "single", "answerable": true, "keywords": ["virtual"]},
+  {"q": "Who must ensure that polling stations are accessible to persons with disabilities?", "tier": "single", "answerable": true, "keywords": ["Election Commission"]},
+  {"q": "Under the DPDP Act, who gives consent for the personal data of a person with disability who has a lawful guardian?", "tier": "hard", "answerable": true, "keywords": ["lawful guardian"]},
+  {"q": "What is the mAP@50 for the Laptop class in the smartphone recognition paper?", "tier": "unanswerable", "answerable": false, "keywords": []},
+  {"q": "What is the latency at 300 m with 64-byte packets and a 2 m antenna?", "tier": "hard", "answerable": true, "keywords": ["647"]},
+  {"q": "What is the recall for Orange in the smartphone recognition paper?", "tier": "hard", "answerable": true, "keywords": ["0.992"]},
+  {"q": "In the smartphone recognition paper, what is the distal positioning mode used for?", "tier": "single", "answerable": true, "keywords": ["scan", "from a distance", "environmental awareness"]},
+  {"q": "What bond amount applies to F-1 student visas?", "tier": "unanswerable", "answerable": false, "keywords": []},
+  {"q": "Under the visa bond rule, which visa categories does the Visa Bond Program cover?", "tier": "single", "answerable": true, "keywords": ["B1/B2", "visitor"]},
+  {"q": "Does paying a visa bond guarantee visa issuance or admission to the United States?", "tier": "hard", "answerable": true, "keywords": ["not guarantee", "no guarantee", "not a guarantee"]},
+  {"q": "How is a visa bond payment made?", "tier": "single", "answerable": true, "keywords": ["Pay.gov", "I-352"]}
+]

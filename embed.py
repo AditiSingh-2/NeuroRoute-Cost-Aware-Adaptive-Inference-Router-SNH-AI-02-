@@ -1,10 +1,10 @@
 import os
 import time
 import numpy as np
+import json
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
-from chunker import load_text, chunk_text
 
 load_dotenv()
 client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
@@ -28,15 +28,20 @@ def embed_texts(texts, task_type):
     raise RuntimeError("Embedding failed 5 times")
 
 
+
 if __name__ == "__main__":
-    text = load_text("docs/sample.txt")
-    chunks = chunk_text(text)
+    chunks = json.load(open("chunks.json", encoding="utf-8"))
+    texts = [
+        c["doc"] + (f", Section {c['section']}" if c["section"] else "") + ": " + c["text"]
+        for c in chunks
+    ]
 
-    vectors = embed_texts(chunks, "RETRIEVAL_DOCUMENT")
+    all_vecs, B = [], 50
+    for i in range(0, len(texts), B):
+        all_vecs.append(embed_texts(texts[i:i + B], "RETRIEVAL_DOCUMENT"))
+        print(f"{min(i + B, len(texts))}/{len(texts)}")
+        time.sleep(2)
 
-    print(f"Chunks: {len(chunks)}")
-    print(f"Vector shape: {vectors.shape}")
-    print(f"First 5 numbers of chunk 1: {vectors[0][:5]}")
-
+    vectors = np.vstack(all_vecs)
+    print("Chunks:", len(chunks), "| Vector shape:", vectors.shape)
     np.save("vectors.npy", vectors)
-    print("Saved vectors.npy")

@@ -1,0 +1,21 @@
+[
+  {
+    "q": "Do the two papers provide evidence that combining smartphone-based scene recognition with LPWAN emergency signaling improves safety?",
+    "criteria": [
+      "Smartphone paper reports recognition performance (mAP, precision, recall)",
+      "LPWAN paper reports signaling measurements (latency, RSSI)",
+      "Treats the smartphone recognition and the LPWAN signaling as separate systems",
+      "States that neither paper measures safety outcomes",
+      "Concludes the evidence is indirect and does not prove improved safety"
+    ],
+    "max_score": 5,
+    "fixed_answer": "I don't know.",
+    "router_answer": "I don't know.",
+    "router_path": [
+      "rag_small",
+      "rag_big"
+    ],
+    "score_fixed": 0,
+    "score_router": 0
+  }
+]

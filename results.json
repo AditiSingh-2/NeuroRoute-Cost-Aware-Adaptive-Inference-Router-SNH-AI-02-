@@ -1,0 +1,253 @@
+{
+  "fixed": [
+    {
+      "tier": "general",
+      "ok": false,
+      "lat": 85.88491106033325,
+      "tok": 933,
+      "cost": 0.00213975,
+      "calls": 1
+    },
+    {
+      "tier": "general",
+      "ok": false,
+      "lat": 3.3483829498291016,
+      "tok": 1422,
+      "cost": 0.0021075,
+      "calls": 1
+    },
+    {
+      "tier": "single",
+      "ok": true,
+      "lat": 8.563287258148193,
+      "tok": 1275,
+      "cost": 0.00251325,
+      "calls": 1
+    },
+    {
+      "tier": "single",
+      "ok": true,
+      "lat": 56.0699999332428,
+      "tok": 1067,
+      "cost": 0.00216525,
+      "calls": 1
+    },
+    {
+      "tier": "hard",
+      "ok": true,
+      "lat": 91.14669275283813,
+      "tok": 1471,
+      "cost": 0.00220425,
+      "calls": 1
+    },
+    {
+      "tier": "unanswerable",
+      "ok": true,
+      "lat": 4.158977508544922,
+      "tok": 2004,
+      "cost": 0.002943,
+      "calls": 1
+    },
+    {
+      "tier": "hard",
+      "ok": true,
+      "lat": 2.851743221282959,
+      "tok": 1989,
+      "cost": 0.00248475,
+      "calls": 1
+    },
+    {
+      "tier": "hard",
+      "ok": true,
+      "lat": 100.53252983093262,
+      "tok": 1832,
+      "cost": 0.002571,
+      "calls": 1
+    },
+    {
+      "tier": "single",
+      "ok": true,
+      "lat": 3.135134696960449,
+      "tok": 1055,
+      "cost": 0.00207525,
+      "calls": 1
+    },
+    {
+      "tier": "unanswerable",
+      "ok": true,
+      "lat": 9.376331329345703,
+      "tok": 2129,
+      "cost": 0.00526575,
+      "calls": 1
+    },
+    {
+      "tier": "single",
+      "ok": true,
+      "lat": 4.441176891326904,
+      "tok": 1380,
+      "cost": 0.002469,
+      "calls": 1
+    },
+    {
+      "tier": "hard",
+      "ok": true,
+      "lat": 3.2870795726776123,
+      "tok": 1258,
+      "cost": 0.0019065,
+      "calls": 1
+    },
+    {
+      "tier": "single",
+      "ok": true,
+      "lat": 6.692919731140137,
+      "tok": 1936,
+      "cost": 0.004848,
+      "calls": 1
+    }
+  ],
+  "router": [
+    {
+      "tier": "general",
+      "ok": true,
+      "lat": 3.015439033508301,
+      "tok": 31,
+      "cost": 1.15e-05,
+      "calls": 1,
+      "escalated": false,
+      "path": "small",
+      "confidence": "high"
+    },
+    {
+      "tier": "general",
+      "ok": false,
+      "lat": 13.545891284942627,
+      "tok": 2503,
+      "cost": 0.002445,
+      "calls": 2,
+      "escalated": true,
+      "path": "rag_small->rag_big",
+      "confidence": "abstained"
+    },
+    {
+      "tier": "single",
+      "ok": true,
+      "lat": 16.848484754562378,
+      "tok": 837,
+      "cost": 0.00042929999999999997,
+      "calls": 1,
+      "escalated": false,
+      "path": "rag_small",
+      "confidence": "high"
+    },
+    {
+      "tier": "single",
+      "ok": true,
+      "lat": 68.41150498390198,
+      "tok": 1645,
+      "cost": 0.00234305,
+      "calls": 2,
+      "escalated": false,
+      "path": "rag_big->verify",
+      "confidence": "high"
+    },
+    {
+      "tier": "hard",
+      "ok": true,
+      "lat": 95.27834248542786,
+      "tok": 2567,
+      "cost": 0.00253745,
+      "calls": 2,
+      "escalated": false,
+      "path": "rag_big->verify",
+      "confidence": "high"
+    },
+    {
+      "tier": "unanswerable",
+      "ok": true,
+      "lat": 13.396658420562744,
+      "tok": 3581,
+      "cost": 0.0034425,
+      "calls": 3,
+      "escalated": true,
+      "path": "small->rag_small->rag_big",
+      "confidence": "abstained"
+    },
+    {
+      "tier": "hard",
+      "ok": true,
+      "lat": 15.723804235458374,
+      "tok": 1673,
+      "cost": 0.0005348999999999999,
+      "calls": 1,
+      "escalated": false,
+      "path": "rag_small",
+      "confidence": "high"
+    },
+    {
+      "tier": "hard",
+      "ok": true,
+      "lat": 22.637279748916626,
+      "tok": 1452,
+      "cost": 0.0004774,
+      "calls": 1,
+      "escalated": false,
+      "path": "rag_small",
+      "confidence": "high"
+    },
+    {
+      "tier": "single",
+      "ok": true,
+      "lat": 3.12442684173584,
+      "tok": 656,
+      "cost": 0.00026060000000000005,
+      "calls": 1,
+      "escalated": false,
+      "path": "rag_small",
+      "confidence": "high"
+    },
+    {
+      "tier": "unanswerable",
+      "ok": true,
+      "lat": 9.376331329345703,
+      "tok": 2129,
+      "cost": 0.00526575,
+      "calls": 1,
+      "escalated": false,
+      "path": "rag_big",
+      "confidence": "abstained"
+    },
+    {
+      "tier": "single",
+      "ok": true,
+      "lat": 12.877098083496094,
+      "tok": 2266,
+      "cost": 0.0027392,
+      "calls": 2,
+      "escalated": false,
+      "path": "rag_big->verify",
+      "confidence": "high"
+    },
+    {
+      "tier": "hard",
+      "ok": true,
+      "lat": 5.17754054069519,
+      "tok": 2164,
+      "cost": 0.0021849,
+      "calls": 2,
+      "escalated": false,
+      "path": "rag_big->verify",
+      "confidence": "low"
+    },
+    {
+      "tier": "single",
+      "ok": true,
+      "lat": 7.841210842132568,
+      "tok": 2889,
+      "cost": 0.0051405,
+      "calls": 2,
+      "escalated": false,
+      "path": "rag_big->verify",
+      "confidence": "low"
+    }
+  ]
+}

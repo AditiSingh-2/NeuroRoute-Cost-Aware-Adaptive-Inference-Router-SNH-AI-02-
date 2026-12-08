@@ -2,3 +2,7 @@
 venv/
 __pycache__/
 vectors.npy
+docs/
+backup/
+chunks.json
+cache.json
